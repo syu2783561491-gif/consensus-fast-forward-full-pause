@@ -7,10 +7,12 @@
 
 如果窗口提示版本不匹配，请先在游戏主菜单核对版本号。确保 Steam 游戏和专服都处于 **42.22.2** 再安装。
 
+2.1.1 修复了快进时批量搬运每组仍按现实时间等候的问题。游戏内房主和专服更新扩展即可启用，入服玩家可继续使用原兼容扩展。
+
 ## 下载哪个文件
 
-- **TMPTime-Extension-2.1.0-Windows.zip** 给加入房间的玩家、游戏内房主，以及平时用批处理开服的 Windows 专服管理员。打开上面的下载页，在 **Assets（附件）** 中下载。右键 ZIP，点 **全部解压缩**，打开解压出的文件夹，双击 **双击开始.cmd**。Windows 隐藏扩展名时，文件显示为 **双击开始**。
-- **TMPTime-Server-Panel-2.1.0.zip** 给支持导入扩展 ZIP 的专服管理面板。下载后直接交给面板导入。
+- **TMPTime-Extension-2.1.1-Windows.zip** 给加入房间的玩家、游戏内房主，以及平时用批处理开服的 Windows 专服管理员。打开上面的下载页，在 **Assets（附件）** 中下载。右键 ZIP，点 **全部解压缩**，打开解压出的文件夹，双击 **双击开始.cmd**。Windows 隐藏扩展名时，文件显示为 **双击开始**。
+- **TMPTime-Server-Panel-2.1.1.zip** 给支持导入扩展 ZIP 的专服管理面板。下载后直接交给面板导入。
 
 ## 选与你对应的用法
 
@@ -19,7 +21,7 @@
 | **加入别人的房间或专服** | 订阅工坊，退出游戏，在菜单选 **1** | 打开并登录 Steam，再用桌面或开始菜单的 **Project Zomboid - Multiplayer Time** 启动，照常进服 |
 | **在游戏里点 Host 开房** | 订阅工坊，退出游戏，在菜单选 **1**，和普通玩家用同一个快捷方式 | 主菜单点「建立服务器 → 服务器设置 → 编辑配置文件」，在「Steam 创意工坊设置」添加该项目，并在「模组设置」确认启用「联机时间控制」。保存后开房 |
 | **Windows 独立专服，用批处理开服** | 保存并停服，在菜单选 **3**，选择平时用的 `.bat` 或 `.cmd`。按提示选择对应世界的 `.ini`，自动启用模组 | 用原脚本旁生成的 **Start-TMPTime-Server.cmd** 开服 |
-| **Windows 独立专服，用管理面板开服** | 保存并停服，在面板导入 **TMPTime-Server-Panel-2.1.0.zip**，勾选启用 | 用面板添加工坊项目并确认模组启用，再启动 |
+| **Windows 独立专服，用管理面板开服** | 保存并停服，在面板导入 **TMPTime-Server-Panel-2.1.1.zip**，勾选启用 | 用面板添加工坊项目并确认模组启用，再启动 |
 
 [订阅「联机时间控制」](https://steamcommunity.com/sharedfiles/filedetails/?id=3845572487)
 
@@ -36,4 +38,4 @@
 
 ## English quick start
 
-Download the Windows ZIP under **Assets**, select **Extract All**, then open the extracted folder. Joining players and in-game hosts can use **Install-TMPTime.cmd** and launch from **Project Zomboid - Multiplayer Time**. For a Windows dedicated server with a batch-file launcher, stop the server and run **Install-TMPTime-Server.cmd**. Select your original launcher and optionally the world's `.ini` to enable the mod. Start the server using **Start-TMPTime-Server.cmd**. If your panel supports importing extension ZIPs, import **TMPTime-Server-Panel-2.1.0.zip** and enable it. The Workshop item is **3845572487** and the mod ID is **ConsensusFastForward**. The matching **Uninstall** scripts remove the extension. The ZIP includes step-by-step instructions.
+Download the Windows ZIP under **Assets**, select **Extract All**, then open the extracted folder. Joining players and in-game hosts can use **Install-TMPTime.cmd** and launch from **Project Zomboid - Multiplayer Time**. For a Windows dedicated server with a batch-file launcher, stop the server and run **Install-TMPTime-Server.cmd**. Select your original launcher and optionally the world's `.ini` to enable the mod. Start the server using **Start-TMPTime-Server.cmd**. If your panel supports importing extension ZIPs, import **TMPTime-Server-Panel-2.1.1.zip** and enable it. The Workshop item is **3845572487** and the mod ID is **ConsensusFastForward**. The matching **Uninstall** scripts remove the extension. The ZIP includes step-by-step instructions.
