@@ -4,10 +4,10 @@
 
 让联机也能一起暂停、快进。搬物资时少等每件读条后的停顿，煮饭也跟游戏时钟一起走。支持《僵尸毁灭工程》**Build 42.22.2**。
 
-工坊模组 **2.1.4** 的「看见僵尸恢复 1×」沿用单人原版规则，默认关闭。要用这项功能，每位在线玩家都要装扩展 **2.1.2**，包括游戏内房主。要修复快进时的烹饪进度，游戏内房主或独立专服需安装扩展 **2.1.3** 并重新开服。要用个人快进，请把工坊模组和时间扩展都更新到 2.2.3。房主或专服以及每位在线玩家都要加载新版扩展。已经装好自动更新的玩家继续用原快捷方式启动，独立专服保存停服后用新版安装包更新。
+工坊模组 **2.1.4** 的「看见僵尸恢复 1×」沿用单人原版规则，默认关闭。要用这项功能，每位在线玩家都要装扩展 **2.1.2**，包括游戏内房主。要修复快进时的烹饪进度，游戏内房主或独立专服需安装扩展 **2.1.3** 并重新开服。要用个人快进，请把工坊模组和时间扩展都更新到 2.2.5。房主或专服以及每位在线玩家都要加载新版扩展。已经装好自动更新的玩家继续用原快捷方式启动，独立专服保存停服后用新版安装包更新。
 
 1. 玩家和游戏内房主先在 Steam 订阅本模组。 [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3845572487)
-2. 下载 Windows 安装包，右键选「全部解压缩」，打开解压后的文件夹，双击 **双击开始.cmd**。Windows 隐藏后缀时显示为「双击开始」。 [下载 Windows 安装包](https://github.com/syu2783561491-gif/consensus-fast-forward-full-pause/releases/download/tmp-time-v2.2.3/TMPTime-Extension-2.2.3-Windows.zip) · [免登录备用下载](https://gcore.jsdelivr.net/gh/syu2783561491-gif/consensus-fast-forward-full-pause@77d0fc7a82923a3836e1445092dd5f0fd4ed224e/downloads/TMPTime-Extension-2.2.3-Windows.zip)
+2. 下载 Windows 安装包，右键选「全部解压缩」，打开解压后的文件夹，双击 **双击开始.cmd**。Windows 隐藏后缀时显示为「双击开始」。 [下载 Windows 安装包](https://github.com/syu2783561491-gif/consensus-fast-forward-full-pause/releases/download/tmp-time-v2.2.5/TMPTime-Extension-2.2.5-Windows.zip) · [免登录备用下载](https://gcore.jsdelivr.net/gh/syu2783561491-gif/consensus-fast-forward-full-pause@e6a2025897a2ff5faae86c2c4d31ba65a2469972/downloads/TMPTime-Extension-2.2.5-Windows.zip)
 
 ## 只看你需要的这一段
 
@@ -17,11 +17,11 @@
 
 **自己开 Windows 独立专服**。保存并停服。如果平时双击批处理开服，点 **3. 安装 Windows 独立专服版**，选择原来的启动脚本，再按提示选择要用的世界配置，让安装器启用模组。装好后用原脚本旁的 **Start-TMPTime-Server.cmd** 开服。
 
-**用管理面板开的专服**。保存停服后，直接向支持导入扩展 ZIP 的面板上传面板版。从「模组管理 → 服务器扩展」导入，勾选「导入后立即启用」。在存档配置中添加工坊 ID `3845572487`、启用模组 ID `ConsensusFastForward` 后开服。 [下载面板扩展 ZIP](https://github.com/syu2783561491-gif/consensus-fast-forward-full-pause/releases/download/tmp-time-v2.2.3/TMPTime-Server-Panel-2.2.3.zip)
+**用管理面板开的专服**。保存停服后，直接向支持导入扩展 ZIP 的面板上传面板版。从「模组管理 → 服务器扩展」导入，勾选「导入后立即启用」。在存档配置中添加工坊 ID `3845572487`、启用模组 ID `ConsensusFastForward` 后开服。 [下载面板扩展 ZIP](https://github.com/syu2783561491-gif/consensus-fast-forward-full-pause/releases/download/tmp-time-v2.2.5/TMPTime-Server-Panel-2.2.5.zip)
 
 - **找不到游戏**。Steam 游戏库右键游戏，选「管理 → 浏览本地文件」，再在安装窗口选刚打开的文件夹。
 - **卸载**。先退出游戏或停服，回到「双击开始.cmd」，点 **2** 卸载玩家版，或点 **4** 卸载批处理专服版。面板用户在扩展列表删除「联机时间控制 · 引擎扩展」。之后可用原入口启动。
 
 ## English quick install
 
-**Windows · Build 42.22.2.** Subscribe on Steam and extract the Windows ZIP. Double-click **Install-TMPTime.cmd** for joining or hosting, then launch **Project Zomboid - Multiplayer Time** with Steam signed in. For a dedicated server, save and stop it, then run **Install-TMPTime-Server.cmd** or import the panel ZIP. Enable Workshop item `3845572487` and mod `ConsensusFastForward` in host or server settings. The optional stock-style nearby zombie brake requires extension 2.1.2 for every online player. Cooking fast-forward requires extension 2.1.3 on the in-game host or dedicated server. Personal fast-forward requires the 2.2.3 Workshop mod and extension on the host or server and every connected player. Existing auto-update shortcuts can download the extension at game startup. To enable auto-updates, install the new Windows player package once. Keep using the same shortcut. Updates are checked before the game starts, and the last compatible installed version still works if downloads are temporarily unavailable. The matching **Uninstall** scripts remove the extension. [GitHub release](https://github.com/syu2783561491-gif/consensus-fast-forward-full-pause/releases/latest)
+**Windows · Build 42.22.2.** Subscribe on Steam and extract the Windows ZIP. Double-click **Install-TMPTime.cmd** for joining or hosting, then launch **Project Zomboid - Multiplayer Time** with Steam signed in. For a dedicated server, save and stop it, then run **Install-TMPTime-Server.cmd** or import the panel ZIP. Enable Workshop item `3845572487` and mod `ConsensusFastForward` in host or server settings. The optional stock-style nearby zombie brake requires extension 2.1.2 for every online player. Cooking fast-forward requires extension 2.1.3 on the in-game host or dedicated server. Personal fast-forward requires the 2.2.5 Workshop mod and extension on the host or server and every connected player. Existing auto-update shortcuts can download the extension at game startup. To enable auto-updates, install the new Windows player package once. Keep using the same shortcut. Updates are checked before the game starts, and the last compatible installed version still works if downloads are temporarily unavailable. The matching **Uninstall** scripts remove the extension. [GitHub release](https://github.com/syu2783561491-gif/consensus-fast-forward-full-pause/releases/latest)
