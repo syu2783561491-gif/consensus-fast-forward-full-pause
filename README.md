@@ -2,10 +2,10 @@
 
 让联机也能一起暂停、快进。搬物资时少等每件读条后的停顿，煮饭也跟游戏时钟一起走。支持《僵尸毁灭工程》**Build 42.22.2**。
 
-当前版本为 **工坊模组 MOD-2.2.9**、**引擎扩展 EXT-2.2.7** 和 **启动面板 1.0.0**。房主或专服和每位玩家都要加载扩展。已装扩展的玩家请覆盖安装一次，即可更新桌面快捷方式并接入 Steam 启动面板。
+当前版本为 **工坊模组 MOD-2.2.9**、**引擎扩展 EXT-2.2.7** 和 **启动面板 1.0.1**。房主或专服和每位玩家都要加载扩展。已装扩展的玩家请覆盖安装一次，即可更新桌面快捷方式并接入 Steam 启动面板。
 
 1. 玩家和游戏内房主先在 Steam 订阅本模组。 [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3845572487)
-2. 下载 **TMPTime-Launcher-1.0.0-Windows.zip**，右键选「全部解压缩」。打开解压后的文件夹，双击 **双击开始.cmd**。Windows 隐藏后缀时显示为「双击开始」。 [下载 Windows 安装包](https://github.com/syu2783561491-gif/consensus-fast-forward-full-pause/releases/download/tmp-time-launcher-v1.0.0/TMPTime-Launcher-1.0.0-Windows.zip) · [免登录备用下载](https://gcore.jsdelivr.net/gh/syu2783561491-gif/consensus-fast-forward-full-pause@96538e6c041cad624c3226a84ca8f6c3cc0d8f45/downloads/TMPTime-Launcher-1.0.0-Windows.zip)
+2. 下载 **TMPTime-Launcher-1.0.1-Windows.zip**，右键选「全部解压缩」。打开解压后的文件夹，双击 **双击开始.cmd**。Windows 隐藏后缀时显示为「双击开始」。 [下载 Windows 安装包](https://github.com/syu2783561491-gif/consensus-fast-forward-full-pause/releases/download/tmp-time-launcher-v1.0.1/TMPTime-Launcher-1.0.1-Windows.zip) · [免登录备用下载](https://gcore.jsdelivr.net/gh/syu2783561491-gif/consensus-fast-forward-full-pause@5939a1356f2da9adc4b0d4e4cc807f4ff679c679/downloads/TMPTime-Launcher-1.0.1-Windows.zip)
 
 ## 只看你需要的这一段
 
@@ -20,11 +20,12 @@
 **用管理面板开的专服**。保存停服后，直接向支持导入扩展 ZIP 的面板上传面板版。从「模组管理 → 服务器扩展」导入，勾选「导入后立即启用」。在存档配置中添加工坊 ID `3845572487`、启用模组 ID `ConsensusFastForward` 后开服。 [下载面板扩展 ZIP](https://github.com/syu2783561491-gif/consensus-fast-forward-full-pause/releases/download/tmp-time-v2.2.7/TMPTime-Server-Panel-2.2.7.zip)
 
 - **找不到游戏**。Steam 游戏库右键游戏，选「管理 → 浏览本地文件」，再在安装窗口选刚打开的文件夹。
+- **选「带扩展启动」后游戏退出**。覆盖安装启动面板 **1.0.1**。新版会显示启动错误，并在 `%LOCALAPPDATA%\TMPTime\Workshop3845572487` 中保存最近一次带扩展启动的日志。
 - **卸载**。退出游戏后，在启动面板选择「卸载扩展」，也可打开「双击开始.cmd」点 **2**。按提示退出 Steam，使原有 Steam 启动选项恢复。批处理专服停服后点 **4**。面板用户在扩展列表删除「联机时间控制 · 引擎扩展」。
 
 ## English quick install
 
-**Windows · Build 42.22.2.** Subscribe to **Workshop mod MOD-2.2.9** on Steam. **Launcher 1.0.0** bundles **engine extension EXT-2.2.7**. Run the player installer once to upgrade an existing installation and integrate the Steam launch button.
+**Windows · Build 42.22.2.** Subscribe to **Workshop mod MOD-2.2.9** on Steam. **Launcher 1.0.1** bundles **engine extension EXT-2.2.7**. Run the player installer once to upgrade an existing installation and integrate the Steam launch button.
 
 Extract the Windows ZIP and run **Install-TMPTime.cmd** to join or host. Exit Steam when prompted, reopen it after setup, and sign in. Use **Project Zomboid - Multiplayer Time** on the desktop or **Play** in the Steam library. The launch panel lets you start with the extension, start the original game, check for updates or uninstall the extension. If setup cannot apply the Steam setting, copy its provided launch options into **Properties → General → Launch Options**.
 
