@@ -2,10 +2,10 @@
 
 让联机也能一起暂停、快进。搬物资时少等每件读条后的停顿，煮饭也跟游戏时钟一起走。支持《僵尸毁灭工程》**Build 42.22.2**。
 
-当前版本为 **工坊模组 MOD-2.2.9**、**引擎扩展 EXT-2.2.7** 和 **启动面板 1.0.2**。房主或专服和每位玩家都要加载扩展。已装扩展的玩家请覆盖安装一次，即可更新桌面快捷方式并接入 Steam 启动面板。
+当前版本为 **工坊模组 MOD-2.2.10**、**引擎扩展 EXT-2.2.8** 和 **启动面板 1.0.2**。房主或专服和每位玩家都要加载扩展。Steam 更新后，已装启动面板的玩家选「带扩展启动」或「检测更新」就能升级。专服管理员请先保存停服，再安装新版扩展。
 
 1. 玩家和游戏内房主先在 Steam 订阅本模组。 [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3845572487)
-2. 下载 **TMPTime-Launcher-1.0.2-Windows.zip**，右键选「全部解压缩」。打开解压后的文件夹，双击 **双击开始.cmd**。Windows 隐藏后缀时显示为「双击开始」。 [下载 Windows 安装包](https://github.com/syu2783561491-gif/consensus-fast-forward-full-pause/releases/download/tmp-time-launcher-v1.0.2/TMPTime-Launcher-1.0.2-Windows.zip) · [免登录备用下载](https://gcore.jsdelivr.net/gh/syu2783561491-gif/consensus-fast-forward-full-pause@a717ab6afed0bc70aef84852378d19565e34c62f/downloads/TMPTime-Launcher-1.0.2-Windows.zip)
+2. 下载 **TMPTime-Extension-2.2.8-Windows.zip**，右键选「全部解压缩」。打开解压后的文件夹，双击 **双击开始.cmd**。Windows 隐藏后缀时显示为「双击开始」。 [下载 Windows 安装包](https://github.com/syu2783561491-gif/consensus-fast-forward-full-pause/releases/download/tmp-time-v2.2.8/TMPTime-Extension-2.2.8-Windows.zip) · [免登录备用下载](https://gcore.jsdelivr.net/gh/syu2783561491-gif/consensus-fast-forward-full-pause@0548e831db3c52a85a091b94976dc31861d93272/downloads/TMPTime-Extension-2.2.8-Windows.zip)
 
 ## 只看你需要的这一段
 
@@ -17,7 +17,7 @@
 
 **自己开 Windows 独立专服**。保存并停服。如果平时双击批处理开服，点 **3. 安装 Windows 独立专服版**，选择原来的启动脚本，再按提示选择要用的世界配置，让安装器启用模组。装好后用原脚本旁的 **Start-TMPTime-Server.cmd** 开服。
 
-**用管理面板开的专服**。保存停服后，直接向支持导入扩展 ZIP 的面板上传面板版。从「模组管理 → 服务器扩展」导入，勾选「导入后立即启用」。在存档配置中添加工坊 ID `3845572487`、启用模组 ID `ConsensusFastForward` 后开服。 [下载面板扩展 ZIP](https://github.com/syu2783561491-gif/consensus-fast-forward-full-pause/releases/download/tmp-time-v2.2.7/TMPTime-Server-Panel-2.2.7.zip)
+**用管理面板开的专服**。保存停服后，直接向支持导入扩展 ZIP 的面板上传面板版。从「模组管理 → 服务器扩展」导入，勾选「导入后立即启用」。在存档配置中添加工坊 ID `3845572487`、启用模组 ID `ConsensusFastForward` 后开服。 [下载面板扩展 ZIP](https://github.com/syu2783561491-gif/consensus-fast-forward-full-pause/releases/download/tmp-time-v2.2.8/TMPTime-Server-Panel-2.2.8.zip) · [免登录备用下载](https://gcore.jsdelivr.net/gh/syu2783561491-gif/consensus-fast-forward-full-pause@0548e831db3c52a85a091b94976dc31861d93272/downloads/TMPTime-Server-Panel-2.2.8.zip)
 
 - **旧版提示「发现其他程序创建的同名文件夹」**。下载 **启动面板 1.0.2**，解压后双击「双击开始」并选 **1**。如果弹出「恢复安装」，点「是」，安装器会先完整备份旧安装目录。
 - **找不到游戏**。Steam 游戏库右键游戏，选「管理 → 浏览本地文件」，再在安装窗口选刚打开的文件夹。
@@ -26,7 +26,7 @@
 
 ## English quick install
 
-**Windows · Build 42.22.2.** Subscribe to **Workshop mod MOD-2.2.9** on Steam. **Launcher 1.0.2** bundles **engine extension EXT-2.2.7**. Run the player installer once to upgrade an existing installation and integrate the Steam launch button.
+**Windows · Build 42.22.2.** Subscribe to **Workshop mod MOD-2.2.10** on Steam. **Launcher 1.0.2** bundles **engine extension EXT-2.2.8**. Existing players can update through the launcher after the Workshop download finishes.
 
 Extract the Windows ZIP and run **Install-TMPTime.cmd** to join or host. If setup offers to repair the installation, choose Yes to back up the previous folder and reinstall. Exit Steam when prompted, reopen it after setup, and sign in. Use **Project Zomboid - Multiplayer Time** on the desktop or **Play** in the Steam library. The launch panel lets you start with the extension, start the original game, check for updates or uninstall the extension. If setup cannot apply the Steam setting, copy its provided launch options into **Properties → General → Launch Options**.
 
